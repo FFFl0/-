@@ -1,0 +1,50 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+
+config_version=5
+
+[application]
+
+config/name="Алхимическая мастерская"
+config/description="Головоломка на сортировку алхимических эссенций"
+run/main_scene="res://scenes/MainMenu.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+boot_splash/bg_color=Color(0.058, 0.055, 0.1, 1)
+config/icon="res://icon.svg"
+
+[autoload]
+
+Elements="*res://scripts/Elements.gd"
+SaveManager="*res://scripts/SaveManager.gd"
+CurrencyManager="*res://scripts/CurrencyManager.gd"
+RecipeManager="*res://scripts/RecipeManager.gd"
+AudioManager="*res://scripts/AudioManager.gd"
+Haptics="*res://scripts/HapticManager.gd"
+AdManager="*res://scripts/AdManager.gd"
+LevelManager="*res://scripts/LevelManager.gd"
+GameManager="*res://scripts/GameManager.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation="portrait"
+window/energy_saving/keep_screen_on=true
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/canvas_textures/default_texture_filter=1
+environment/defaults/default_clear_color=Color(0.058, 0.055, 0.1, 1)
+
+[physics]
+
+common/enable_pause_aware_picking=true

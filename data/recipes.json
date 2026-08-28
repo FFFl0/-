@@ -1,0 +1,12 @@
+[
+	{"id": "steam", "name": "Пар", "components": [0, 1], "unlock_level": 5, "description": "Огонь + Вода"},
+	{"id": "life", "name": "Жизнь", "components": [2, 1], "unlock_level": 12, "description": "Земля + Вода"},
+	{"id": "lava", "name": "Лава", "components": [0, 2], "unlock_level": 20, "description": "Огонь + Земля"},
+	{"id": "cloud", "name": "Облако", "components": [3, 1], "unlock_level": 28, "description": "Воздух + Вода"},
+	{"id": "energy", "name": "Энергия", "components": [6, 5], "unlock_level": 35, "description": "Свет + Тьма"},
+	{"id": "crystal", "name": "Кристалл", "components": [2, 7], "unlock_level": 45, "description": "Земля + Магия"},
+	{"id": "storm", "name": "Шторм", "components": [3, 0], "unlock_level": 55, "description": "Воздух + Огонь"},
+	{"id": "illusion", "name": "Иллюзия", "components": [5, 7], "unlock_level": 65, "description": "Тьма + Магия"},
+	{"id": "dawn", "name": "Рассвет", "components": [6, 4], "unlock_level": 75, "description": "Свет + Природа"},
+	{"id": "ether", "name": "Эфир", "components": [7, 3], "unlock_level": 90, "description": "Магия + Воздух"}
+]

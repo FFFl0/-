@@ -1,0 +1,15 @@
+# Godot 4 — служебные и генерируемые файлы
+.godot/
+.import/
+export.cfg
+export_credentials.cfg
+*.translation
+
+# Сборки
+build/
+*.apk
+*.aab
+
+# ОС/редакторы
+.DS_Store
+Thumbs.db

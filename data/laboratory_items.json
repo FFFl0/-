@@ -1,0 +1,14 @@
+[
+	{"id": "default_table", "name": "Простой стол", "category": "Мебель", "cost": 0},
+	{"id": "default_shelf", "name": "Деревянная полка", "category": "Мебель", "cost": 0},
+	{"id": "alchemy_table", "name": "Алхимический стол", "category": "Мебель", "cost": 150},
+	{"id": "cauldron", "name": "Котёл", "category": "Мебель", "cost": 200},
+	{"id": "bookshelf", "name": "Полка с книгами", "category": "Мебель", "cost": 180},
+	{"id": "crystals", "name": "Кристаллы силы", "category": "Декор", "cost": 220},
+	{"id": "plants", "name": "Декоративные растения", "category": "Декор", "cost": 120},
+	{"id": "bg_twilight", "name": "Фон: Сумеречная башня", "category": "Фоны", "cost": 250},
+	{"id": "bg_deepcave", "name": "Фон: Подземная пещера", "category": "Фоны", "cost": 250},
+	{"id": "bottle_crystal", "name": "Хрустальная колба", "category": "Колбы", "cost": 300},
+	{"id": "bottle_ancient", "name": "Древняя колба", "category": "Колбы", "cost": 300},
+	{"id": "sparkle_effect", "name": "Эффект: Мерцание", "category": "Эффекты", "cost": 180}
+]

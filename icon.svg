@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fe8e0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7fe8e0" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#a64bf4"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="#120f22"/>
+  <path d="M52 18 h24 v22 l18 34 a20 20 0 0 1 -18 30 h-24 a20 20 0 0 1 -18 -30 l18 -34 z"
+        fill="url(#glass)" stroke="#bfefff" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M40 84 a20 20 0 0 0 18 20 h12 a20 20 0 0 0 18 -20 z" fill="url(#liquid)" opacity="0.9"/>
+  <rect x="50" y="14" width="28" height="10" rx="3" fill="#bfefff" opacity="0.8"/>
+  <circle cx="58" cy="72" r="3" fill="#ffffff" opacity="0.6"/>
+  <circle cx="70" cy="60" r="2" fill="#ffffff" opacity="0.5"/>
+</svg>
